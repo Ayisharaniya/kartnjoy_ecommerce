@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<style>
+/* Navbar base */
+.navbar {
+  background: linear-gradient(90deg, #1f3c88, #4b6cb7); /* blue-grey gradient */
+  padding: 12px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Brand */
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: #e0e6ed !important;
+  font-weight: 500;
+  margin-left: 15px;
+  position: relative;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* Underline animation */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #ffffff;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active link */
+.navbar-nav .nav-link.active {
+  color: #ffffff !important;
+}
+
+/* Toggler (mobile) */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* Optional: change hamburger icon color */
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+</style>
+
+<style>
+/* Footer base */
+footer {
+  background: linear-gradient(135deg, #1f3c88, #2c3e50); /* blue-grey */
+  color: #dcdcdc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+footer h5 {
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+/* Underline effect */
+footer h5::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #c0c0c0; /* silver */
+  display: block;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* Text */
+footer p {
+  font-size: 14px;
+  color: #cfd8dc;
+}
+
+/* Links */
+footer a {
+  color: #cfd8dc;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+footer a:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+/* List spacing */
+footer ul li {
+  margin-bottom: 8px;
+}
+
+/* Divider */
+footer hr {
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* Bottom text */
+footer .text-center p {
+  font-size: 13px;
+  color: #b0bec5;
+}
+
+/* Smooth feel */
+footer * {
+  transition: all 0.3s ease;
+}
+</style>
+
+
+<style>
+/* Title */
+.contact-title {
+  color: #1f3c88;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Left info box */
+.contact-info {
+  background: linear-gradient(135deg, #e3ecff, #f4f7fb);
+  border: 1px solid #d6e0f0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Form box */
+.contact-form {
+  background: #ffffff;
+  border: 1px solid #d6e0f0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #cfd8dc;
+}
+
+.form-control:focus {
+  border-color: #4b6cb7;
+  box-shadow: 0 0 5px rgba(75,108,183,0.3);
+}
+
+/* Button */
+.btn-primary {
+  background: linear-gradient(90deg, #1f3c88, #4b6cb7);
+  border: none;
+  font-weight: 500;
+  padding: 10px;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #163172, #3a56a0);
+}
+
+/* Checkbox */
+.form-check-input:checked {
+  background-color: #4b6cb7;
+  border-color: #4b6cb7;
+}
+
+/* Smooth hover */
+.contact-info:hover,
+.contact-form:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+</style>
+
+
+    </head>
+<body style="background-color: silver;">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+    
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">KartnJoy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="product.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">about</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container my-5">
+
+  <!-- Heading -->
+  <div class="text-center mb-5">
+    <h3 class="contact-title">KartnJoy Help Center | 24×7 Customer Care Support</h3>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Left Content -->
+    <div class="col-md-6">
+      <div class="contact-info p-4 rounded-4">
+        <p>
+          The <b>KartnJoy</b> Help Centre page lists out various types of issues that you may have encountered so 
+          that there can be quick resolution and you can go back to shopping online. For example, you can 
+          get more information regarding order tracking, delivery date changes, help with returns 
+          (and refunds), and much more.
+          <br><br>
+          The Help Centre also lists out more information that you may need regarding payment, shopping, and more. 
+          You can access support if you need professional help regarding various topics. The support executive will
+          ensure speedy assistance so that your shopping experience is positive and enjoyable.
+        </p>
+      </div>
+    </div>
+
+    <!-- Right Form -->
+    <div class="col-md-6">
+      <div class="contact-form p-4 rounded-4">
+
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" placeholder="Enter your email">
+            <div class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Your Issue?</label>
+            <input type="text" class="form-control" placeholder="Describe your issue">
+          </div>
+
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Check me out</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Submit</button>
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-md-3">
+        <h5>KartnJoy</h5>
+        <p>Your trusted online store for quality products at affordable prices.</p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light">Home</a></li>
+          <li><a href="product.html" class="text-light">Shop</a></li>
+          <li><a href="about.html" class="text-light">About</a></li>
+          <li><a href="contact.html" class="text-light">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="col-md-3">
+        <h5>Customer Support</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light">Returns</a></li>
+          <li><a href="#" class="text-light">Shipping</a></li>
+          <li><a href="#" class="text-light">FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3">
+        <h5>Contact</h5>
+        <p>Email: support@kartnjoy.com</p>
+        <p>Phone: +91-XXXXXXXXXX</p>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="text-center">
+      <p class="mb-0">© 2026 Your Brand. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>
